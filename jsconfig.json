@@ -1,10 +1,11 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
+    "rootDir": ".",
+    "ignoreDeprecations": "6.0",
     "experimentalDecorators": true,
     "paths": {
       "@themost/sqlite": [
-        "src/index"
+        "./src/index"
       ]
     }
   }
